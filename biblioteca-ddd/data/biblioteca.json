@@ -1,0 +1,14 @@
+{
+  "usuarios": [
+    {
+      "id": "USR-a2b52ec9-73f4-4c98-a924-42dafe7ac6cf",
+      "nome": "luan",
+      "email": "luan@gmail.com"
+    },
+    {
+      "id": "USR-b1e9885b-2e67-4d11-a2ea-9a9f3d541432",
+      "nome": "Rafa",
+      "email": "rafa@gmail.com"
+    }
+  ]
+}
