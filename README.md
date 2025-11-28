@@ -125,7 +125,7 @@ public class Main {
 ### 1) Clonar o projeto
 
 ```bash
-git clone https://github.com/SEU_USUARIO/biblioteca-ddd.git
+git clone https://github.com/LuanAlvesCamargo/Desenvolvimento-de-Aplicacao-com-DDD-MVC-Design-Pattern
 ```
 
 ### 2) Entrar na pasta
